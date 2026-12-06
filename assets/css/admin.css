@@ -1,0 +1,49 @@
+/* COD WhatsApp Confirm - admin styles (logical properties keep RTL correct automatically). */
+
+.codwc-send {
+	background: #25d366 !important;
+	border-color: #1ebe5b !important;
+	color: #fff !important;
+	font-weight: 600;
+}
+
+.codwc-send:hover,
+.codwc-send:focus {
+	background: #1ebe5b !important;
+	border-color: #17a94f !important;
+	color: #fff !important;
+}
+
+.codwc-message {
+	white-space: pre-wrap;
+	direction: rtl;
+	text-align: right;
+	background: #f6f7f7;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 8px;
+	margin: 6px 0 0;
+}
+
+.codwc-preview summary {
+	cursor: pointer;
+	color: #2271b1;
+}
+
+.codwc-confirmed {
+	color: #008a20;
+	font-weight: 600;
+}
+
+.codwc-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 10px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.codwc-badge-confirmed {
+	background: #e6f6e9;
+	color: #008a20;
+}
